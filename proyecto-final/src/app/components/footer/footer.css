@@ -1,0 +1,10 @@
+footer, 
+footer p, 
+footer a, 
+footer li {
+    color: #ffffff !important;
+}
+
+footer a:hover {
+    color: #cccccc !important;
+}

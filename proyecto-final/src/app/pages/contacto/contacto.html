@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Empresa</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://jsdelivr.net" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://jsdelivr.net" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <section class="container py-5">
+        <!-- Encabezado -->
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Contáctanos</h2>
+            <p class="text-muted">Estamos aquí para ayudarte. Envíanos un mensaje o búscanos en nuestras oficinas.</p>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+            <!-- Columna de Información de la Empresa -->
+            <div class="col-lg-4">
+                <div class="card h-100 border-0 shadow-sm p-4">
+                    <h4 class="mb-4 fw-semibold text-primary">Información</h4>
+                    
+                    <!-- Dirección -->
+                    <div class="d-flex align-items-start mb-3">
+                        <div class="bg-primary-subtle text-primary rounded p-2 me-3">
+                            <i class="bi bi-geo-alt-fill fs-5"></i>
+                        </div>
+                        <div>
+                            <h6 class="mb-0 fw-bold">Dirección</h6>
+                            <p class="text-muted mb-0">Av. Principal 123, Ciudad, País</p>
+                        </div>
+                    </div>
+
+                    <!-- Teléfono -->
+                    <div class="d-flex align-items-start mb-3">
+                        <div class="bg-success-subtle text-success rounded p-2 me-3">
+                            <i class="bi bi-telephone-fill fs-5"></i>
+                        </div>
+                        <div>
+                            <h6 class="mb-0 fw-bold">Teléfono</h6>
+                            <p class="text-muted mb-0">+123 456 7890</p>
+                        </div>
+                    </div>
+
+                    <!-- Correo -->
+                    <div class="d-flex align-items-start mb-4">
+                        <div class="bg-warning-subtle text-warning rounded p-2 me-3">
+                            <i class="bi bi-envelope-fill fs-5"></i>
+                        </div>
+                        <div>
+                            <h6 class="mb-0 fw-bold">Correo Electrónico</h6>
+                            <p class="text-muted mb-0">contacto@empresa.com</p>
+                        </div>
+                    </div>
+
+                    <!-- Horario -->
+                    <div class="border-top pt-3">
+                        <h6 class="fw-bold">Horario de Atención</h6>
+                        <small class="text-muted d-block">Lunes a Viernes: 9:00 AM - 6:00 PM</small>
+                        <small class="text-muted d-block">Sábados: 9:00 AM - 1:00 PM</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Columna del Formulario -->
+            <div class="col-lg-6">
+                <div class="card border-0 shadow-sm p-4">
+                    <h4 class="mb-4 fw-semibold text-primary">Envíanos un mensaje</h4>
+                    
+                    <form action="#" method="POST">
+                        <div class="row g-3">
+                            <!-- Nombre -->
+                            <div class="col-md-6">
+                                <label for="nombre" class="form-label text-secondary small fw-bold">Nombre completo</label>
+                                <input type="text" class="form-control" id="nombre" placeholder="Juan Pérez" required>
+                            </div>
+                            
+                            <!-- Correo -->
+                            <div class="col-md-6">
+                                <label for="email" class="form-label text-secondary small fw-bold">Correo electrónico</label>
+                                <input type="email" class="form-control" id="email" placeholder="juan@ejemplo.com" required>
+                            </div>
+
+                            <!-- Asunto -->
+                            <div class="col-12">
+                                <label for="asunto" class="form-label text-secondary small fw-bold">Asunto</label>
+                                <input type="text" class="form-control" id="asunto" placeholder="¿En qué podemos ayudarte?" required>
+                            </div>
+
+                            <!-- Mensaje -->
+                            <div class="col-12">
+                                <label for="mensaje" class="form-label text-secondary small fw-bold">Mensaje</label>
+                                <textarea class="form-control" id="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                            </div>
+
+                            <!-- Botón de Envío -->
+                            <div class="col-12 mt-4">
+                                <button type="submit" class="btn btn-primary w-100 py-2 fw-bold shadow-sm">
+                                    Enviar Mensaje
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://jsdelivr.net"></script>
+</body>
+</html>
